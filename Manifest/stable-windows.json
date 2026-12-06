@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "channel": "stable",
+  "blender": {
+    "version": "4.5.12",
+    "exe": "blender.exe",
+    "archive": {
+      "path": "https://github.com/hann3d/FrameEater-Production/releases/download/distribution-v1/blender-4.5.12-windows-x64.zip",
+      "sha256": "317ef64e7a2c3cc79ec810c766ae9828aff865bea78039dc695b3f1118c34b4f"
+    }
+  },
+  "addons": [
+    {
+      "id": "camera_shakify",
+      "name": "Camera Shakify",
+      "type": "legacy",
+      "version": "1.0.0",
+      "enabled": true,
+      "package_dir": "camera_shakify",
+      "archive": {
+        "path": "https://github.com/hann3d/FrameEater-Production/releases/download/distribution-v1/camera_shakify.zip",
+        "sha256": "43a83f0edcf795fa338be4ab404fbcb4a12d608ea56e2c7fc9307c0aa52ec577"
+      }
+    },
+    {
+      "id": "frame_eater_add_on",
+      "name": "Frame Eater Add-on",
+      "type": "legacy",
+      "version": "1.1.1",
+      "enabled": true,
+      "package_dir": "frame_eater_add_on",
+      "archive": {
+        "path": "https://github.com/hann3d/FrameEater-Production/releases/download/distribution-v1/frame_eater_add_on-1.1.1.zip",
+        "sha256": "3767b4e882579705a984ca25d91f395cef82e6e5f0dbae1e70f211871b450d39"
+      }
+    },
+    {
+      "id": "add_camera_rigs",
+      "name": "Add Camera Rigs",
+      "type": "extension",
+      "version": "1.9.2",
+      "enabled": true,
+      "archive": {
+        "path": "https://github.com/hann3d/FrameEater-Production/releases/download/distribution-v1/add-on-add-camera-rigs-v1.9.2.zip",
+        "sha256": "548ecf6372563948f5b3cf292dd01a3209f77ef730eb38b0197cd50ffd7377cd"
+      }
+    },
+    {
+      "id": "raha_tools_blender_4_x_x",
+      "name": "Raha Tools",
+      "type": "legacy",
+      "version": "V02",
+      "enabled": true,
+      "package_dir": "RAHA_TOOLS_BLENDER_4_X_X",
+      "archive": {
+        "path": "https://github.com/hann3d/FrameEater-Production/releases/download/distribution-v1/RAHA_TOOLS_V02_BLENDER_4_X_X.zip",
+        "sha256": "3bb76265b9f93a501d21032501cba9b03efa71cc06875de41b10a8604a537be0"
+      }
+    },
+    {
+      "id": "animaide",
+      "name": "AnimAide",
+      "type": "legacy",
+      "version": "1.0.38",
+      "enabled": true,
+      "package_dir": "animaide-1_0_38_39",
+      "archive": {
+        "path": "https://github.com/hann3d/FrameEater-Production/releases/download/distribution-v1/animaide-1_0_38_39.zip",
+        "sha256": "8b6d7c2429ec63acafb12eda45e1bfa436b3feb890e4f4cf1e52da9befdad32b"
+      }
+    },
+    {
+      "id": "Gerbong_Switcher",
+      "name": "Gerbong Hider (Animator)",
+      "type": "legacy",
+      "version": "1.0.0",
+      "enabled": true,
+      "package_dir": "Gerbong_Switcher",
+      "archive": {
+        "path": "https://github.com/hann3d/FrameEater-Production/releases/download/distribution-v1/Gerbong_Switcher.zip",
+        "sha256": "bcd6cc41101a83c5e6a02d729ce1b4c1d61ce822db63fb5b7f06df7f6b982db9"
+      }
+    },
+    {
+      "id": "Recovery_Datablocks",
+      "name": "Smart Missing Data Relinker",
+      "type": "legacy",
+      "version": "1.0.0",
+      "enabled": true,
+      "package_dir": "Recovery_Datablocks",
+      "archive": {
+        "path": "https://github.com/hann3d/FrameEater-Production/releases/download/distribution-v1/Recovery_Datablocks.zip",
+        "sha256": "fa9f4a5071f088abe8627dc8d5a2d6df4d50899311d31757ec03d192287cf8d5"
+      }
+    }
+  ]
+}
